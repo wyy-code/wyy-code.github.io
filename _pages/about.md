@@ -14,14 +14,15 @@ redirect_from:
 
 I am a Ph.D. student at The Hong Kong Polytechnic University (PolyU), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/).
 
-My research centers on **model fusion**: combining trained models from different domains, architectures, or datasets into a single stronger model that aggregates complementary knowledge and improves performance, generalization, and efficiency. More broadly, I am interested in large language models, multimodal learning, and knowledge graphs.
+My research centers on **model fusion**: combining trained models from different domains, architectures, or datasets into a single stronger model that aggregates complementary knowledge and improves performance, generalization, and efficiency. More broadly, I am interested in large language models, long-horizon coding agents, multimodal learning, and knowledge graphs.
 
 Before joining PolyU, I received my B.S. from the College of Science at Beijing University of Posts and Telecommunications (BUPT), and was recommended for postgraduate study at the State Key Laboratory of Networking and Switching Technology, BUPT.
 
-I also lead the long-horizon post-training group within the coding agent team at [InfiX-AI](https://infix-ai.com/), focusing on post-training for complex, long-horizon software engineering tasks.
+I also lead the long-horizon post-training group within the coding agent team at [InfiX-AI](https://infix-ai.com/), where I led the long-horizon coding agent post-training of [**InfiX-V1**](https://arxiv.org/abs/2611.41324), a 209B-parameter MoE foundation model with 14B active parameters. My work focuses on post-training for complex, long-horizon software engineering tasks.
 
 # 🔥 News
 
+- **Dec 2026** — We released [**InfiX-V1**](https://infix.io/research/InfiX-V1), a 209B-A14B MoE foundation model trained from scratch with approximately $1M in compute cost under our progressive training paradigm, PACE. I led its long-horizon coding agent post-training. [[Technical Report]](https://arxiv.org/abs/2611.41324) [[Model]](https://huggingface.co/InfiX-ai/InfiX-V1-base)
 - **Sep 2026** — Three papers were accepted to NeurIPS 2026.
 - **May 2026** — Our paper *Model Merging Scaling Laws in Large Language Models* was accepted to ICML 2026.
 - **2025** — Two papers on LLM fusion were accepted to NeurIPS 2025.
@@ -224,6 +225,8 @@ I also lead the long-horizon post-training group within the coding agent team at
 
 <div class="pub-nav">
   <span>Tracks</span>
+  <a href="#pub-FoundationModels">Foundation Models</a>
+  <span>·</span>
   <a href="#pub-Merging">Merging</a>
   <span>·</span>
   <a href="#pub-Fusion&Distillation">Fusion&Distillation</a>
@@ -231,6 +234,31 @@ I also lead the long-horizon post-training group within the coding agent team at
   <a href="#pub-Alignment">Alignment</a>
   <span>·</span>
   <a href="#pub-Agents">Agents</a>
+</div>
+
+<h2 id="pub-FoundationModels" class="pub-year">Foundation Models</h2>
+
+<div class="pub-card featured">
+  <div class="pub-topline">
+    <span class="pub-venue preprint">Technical Report · 2026</span>
+    <span class="pub-badge highlight">209B-A14B MoE</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2611.41324">InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence</a>
+  </div>
+  <div class="pub-authors">
+    Botao Yang, Cheng Li, Chenghao Zhang, &hellip;, <strong>Yuanyi Wang</strong>, &hellip;, Jianmin Wu, Hongxia Yang
+  </div>
+  <div class="pub-authors">
+    <strong>My contribution:</strong> Led long-horizon coding agent post-training for InfiX-V1.
+  </div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2611.41324">Paper</a>
+    <a href="https://infix.io/research/InfiX-V1">Technical Report</a>
+    <a href="https://huggingface.co/InfiX-ai/InfiX-V1-base">Base Model</a>
+    <a href="https://infix.io/model">InfiX-V1-preview</a>
+    <a href="https://infix.io/news/infix-v1-launch">Release</a>
+  </div>
 </div>
 
 <h2 id="pub-Merging" class="pub-year">Merging</h2>
@@ -583,7 +611,7 @@ I also lead the long-horizon post-training group within the coding agent team at
 
 # 💻 Internships
 
-- **Mar. 2025 – Present** — InfiX-AI, Guangdong, China
+- **Mar. 2025 – Present** — [InfiX-AI](https://infix-ai.com/), Guangdong, China — Researcher; Long-Horizon Post-Training Lead, Coding Agent Team ([InfiX-V1](https://arxiv.org/abs/2611.41324))
 - **Nov. 2023 – Jan. 2025** — Huawei 2012 Lab, Guangdong, China
 
 <!--
