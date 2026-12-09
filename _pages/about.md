@@ -1,35 +1,39 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Yuanyi Wang — LLM post-training, long-horizon coding agents, and efficient knowledge transfer."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<span class='anchor' id='about-me'></span>
+<span class="anchor" id="about-me"></span>
 
 # 👋 About Me
 
-I am a Ph.D. student at The Hong Kong Polytechnic University (PolyU), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/).
+I am a Ph.D. student in Computer Science at The Hong Kong Polytechnic University (PolyU), advised by [Prof. Hongxia Yang](https://www4.comp.polyu.edu.hk/~hongxyang/).
 
-My research centers on **model fusion**: combining trained models from different domains, architectures, or datasets into a single stronger model that aggregates complementary knowledge and improves performance, generalization, and efficiency. More broadly, I am interested in large language models, long-horizon coding agents, multimodal learning, and knowledge graphs.
+My research focuses on **LLM post-training and long-horizon agents**, with an emphasis on coding and software engineering. I study how models acquire new capabilities, retain existing ones, and apply them reliably over extended interactions. My current work spans **agent training and evaluation, on-policy distillation, and continual post-training**.
 
-Before joining PolyU, I received my B.S. from the College of Science at Beijing University of Posts and Telecommunications (BUPT), and was recommended for postgraduate study at the State Key Laboratory of Networking and Switching Technology, BUPT.
+At [InfiX-AI](https://infix.io/), I lead the long-horizon post-training group within the coding agent team. I led this effort for [**InfiX-V1**](https://arxiv.org/abs/2611.41324), a 209B-parameter mixture-of-experts (MoE) model with 14B active parameters.
 
-I also lead the long-horizon post-training group within the coding agent team at [InfiX-AI](https://infix-ai.com/), where I led the long-horizon coding agent post-training of [**InfiX-V1**](https://arxiv.org/abs/2611.41324), a 209B-parameter MoE foundation model with 14B active parameters. My work focuses on post-training for complex, long-horizon software engineering tasks.
+## Research Focus
+
+- **Long-horizon agent learning.** Training coding agents to complete complex software engineering tasks, with an interest in reinforcement learning and distillation for learning from extended interactions.
+- **Knowledge transfer and capability retention.** Understanding which teacher signals models can learn from and how to acquire new capabilities while preserving existing ones. This builds on my work in model fusion and merging.
+- **Agent evaluation.** Evaluating whether coding agents can jointly satisfy interdependent requirements in repository-level tasks, and analyzing the gap between partial progress and complete task resolution.
 
 # 🔥 News
 
-- **Dec 2026** — We released [**InfiX-V1**](https://infix.io/research/InfiX-V1), a 209B-A14B MoE foundation model trained from scratch with approximately $1M in compute cost under our progressive training paradigm, PACE. I led its long-horizon coding agent post-training. [[Technical Report]](https://arxiv.org/abs/2611.41324) [[Model]](https://huggingface.co/InfiX-ai/InfiX-V1-base)
-- **Sep 2026** — Three papers were accepted to NeurIPS 2026.
-- **May 2026** — Our paper *Model Merging Scaling Laws in Large Language Models* was accepted to ICML 2026.
-- **2025** — Two papers on LLM fusion were accepted to NeurIPS 2025.
-- **2025** — Our model InfiGFusion-14B was released on Hugging Face and received 4K+ stars.
-- **2024** — Our paper on multi-modal entity alignment was selected as a Best Paper Candidate at ICMR 2024.
+- **Dec 2026** — We released [**InfiX-V1**](https://infix.io/research/InfiX-V1), a 209B-A14B MoE model. I led its long-horizon coding agent post-training. [[Technical Report]](https://arxiv.org/abs/2611.41324) [[Base Model]](https://huggingface.co/InfiX-ai/InfiX-V1-base)
+- **Sep 2026** — Three papers were accepted to NeurIPS 2026: [Geometry Conflict](https://arxiv.org/abs/2605.09608), [FeatCal](https://arxiv.org/abs/2605.13030) (**Spotlight**), and [NPCBench](https://arxiv.org/abs/2611.08369).
+- **May 2026** — [Model Merging Scaling Laws in Large Language Models](https://arxiv.org/abs/2509.24244) was accepted to ICML 2026.
+- **2025** — [InfiGFusion](https://arxiv.org/abs/2505.13893) and [InfiFPO](https://arxiv.org/abs/2505.13878) were accepted to NeurIPS 2025. We also released [InfiGFusion-14B](https://huggingface.co/InfiX-ai/InfiGFusion-14B).
 
-# 📝 Publications
+<span class="anchor" id="publications"></span>
+
+# 📝 Selected Publications & Projects
 
 <style>
 :root {
@@ -205,6 +209,24 @@ I also lead the long-horizon post-training group within the coding agent team at
   text-decoration: none;
 }
 
+.pub-summary {
+  margin-top: 0.45rem;
+  color: var(--pub-ink);
+  font-size: 0.9rem;
+}
+
+.pub-nav a:focus-visible,
+.pub-title:focus-visible,
+.pub-links a:focus-visible {
+  outline: 2px solid var(--pub-blue);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-card { transition: none; }
+  .pub-card:hover { transform: none; }
+}
+
 @media (max-width: 640px) {
   .pub-nav {
     display: flex;
@@ -224,19 +246,14 @@ I also lead the long-horizon post-training group within the coding agent team at
 </style>
 
 <div class="pub-nav">
-  <span>Tracks</span>
-  <a href="#pub-FoundationModels">Foundation Models</a>
+  <a href="#selected-work">Selected Work</a>
   <span>·</span>
-  <a href="#pub-Merging">Merging</a>
+  <a href="#research-experience">Research Experience</a>
   <span>·</span>
-  <a href="#pub-Fusion&Distillation">Fusion&Distillation</a>
-  <span>·</span>
-  <a href="#pub-Alignment">Alignment</a>
-  <span>·</span>
-  <a href="#pub-Agents">Agents</a>
+  <a href="#other-publications">Other Publications</a>
 </div>
 
-<h2 id="pub-FoundationModels" class="pub-year">Foundation Models</h2>
+<span class="anchor" id="selected-work"></span>
 
 <div class="pub-card featured">
   <div class="pub-topline">
@@ -253,30 +270,146 @@ I also lead the long-horizon post-training group within the coding agent team at
     <strong>My contribution:</strong> Led long-horizon coding agent post-training for InfiX-V1.
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/abs/2611.41324">Paper</a>
-    <a href="https://infix.io/research/InfiX-V1">Technical Report</a>
+    <a href="https://arxiv.org/abs/2611.41324">Technical Report</a>
+    <a href="https://infix.io/research/InfiX-V1">Project</a>
     <a href="https://huggingface.co/InfiX-ai/InfiX-V1-base">Base Model</a>
     <a href="https://infix.io/model">InfiX-V1-preview</a>
-    <a href="https://infix.io/news/infix-v1-launch">Release</a>
+    <a href="https://infix.io/news/infix-v1-launch">Announcement</a>
   </div>
 </div>
 
-<h2 id="pub-Merging" class="pub-year">Merging</h2>
+<div class="pub-card featured">
+  <div class="pub-topline">
+    <span class="pub-venue">NeurIPS 2026</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2605.09608">Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training</a>
+  </div>
+  <div class="pub-authors">
+    <strong>Yuanyi Wang</strong>, Yifan Yang, Su Lu, Yanggan Gu, Pengkai Wang, Wenjun Wang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Jialun Cao, Shing-Chi Cheung, Hongxia Yang
+  </div>
+  <div class="pub-summary">Studies capability interference and retention in continual LLM post-training through task geometry.</div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2605.09608">Paper</a>
+    <a href="https://github.com/wyy-code/GCWM">Code</a>
+  </div>
+</div>
+
+<div class="pub-card featured">
+  <div class="pub-topline">
+    <span class="pub-venue preprint">Preprint · 2026</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2605.26844">Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation</a>
+  </div>
+  <div class="pub-authors">
+    <strong>Yuanyi Wang</strong>, Su Lu, Yanggan Gu, Pengkai Wang, Yifan Yang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang
+  </div>
+  <div class="pub-summary">Identifies learnable teacher signals for selective on-policy distillation.</div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2605.26844">Paper</a>
+    <a href="https://github.com/wyy-code/TA-OPD">Code</a>
+  </div>
+</div>
 
 <div class="pub-card featured">
   <div class="pub-topline">
     <span class="pub-venue">ICML 2026</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2509.24244">Model Merging Scaling Laws in Large Language Models</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2509.24244">Model Merging Scaling Laws in Large Language Models</a>
   </div>
   <div class="pub-authors">
     <strong>Yuanyi Wang</strong>, Yanggan Gu, Yiming Zhang, Qi Zhou, Zhaoyi Yan, Congkai Xie, Xinyao Wang, Jianbo Yuan, Hongxia Yang
   </div>
+  <div class="pub-summary">Characterizes how merging performance scales with model size and the number of experts.</div>
   <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2509.24244">Paper</a>
+    <a href="https://arxiv.org/abs/2509.24244">Paper</a>
     <a href="https://github.com/InfiXAI/Merging-Scaling-Law">Code</a>
-    <a href="https://huggingface.co/collections/InfiX-ai/scaling-law">Repo</a>
+    <a href="https://huggingface.co/collections/InfiX-ai/scaling-law">Models</a>
+  </div>
+</div>
+
+<div class="pub-card featured">
+  <div class="pub-topline">
+    <span class="pub-venue">NeurIPS 2025</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2505.13893">InfiGFusion: Graph-on-Logits Distillation via Efficient Gromov-Wasserstein for Model Fusion</a>
+  </div>
+  <div class="pub-authors">
+    <strong>Yuanyi Wang</strong>, Zhaoyi Yan, Yiming Zhang, Qi Zhou, Yanggan Gu, Fei Wu, Hongxia Yang
+  </div>
+  <div class="pub-summary">Studies efficient transfer of complementary model capabilities through structured logit distillation.</div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2505.13893">Paper</a>
+    <a href="https://huggingface.co/InfiX-ai/InfiGFusion-14B">Model</a>
+  </div>
+</div>
+
+<span class="anchor" id="research-experience"></span>
+
+# 💻 Research Experience
+
+**[InfiX-AI](https://infix.io/) · Coding Agent Team**  
+Mar. 2025 – Present · Guangdong, China
+
+- Lead the long-horizon post-training group, developing coding agents for complex software engineering tasks.
+- Led long-horizon coding agent post-training for [InfiX-V1](https://arxiv.org/abs/2611.41324) (209B total / 14B active parameters), spanning training data development, model training, and evaluation.
+
+**Huawei 2012 Lab · Research Intern**  
+Nov. 2023 – Jan. 2025 · Guangdong, China
+
+<span class="anchor" id="other-publications"></span>
+
+# Other Publications
+
+<div class="pub-card">
+  <div class="pub-topline">
+    <span class="pub-venue">NeurIPS 2026</span>
+    <span class="pub-badge highlight">Spotlight</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2605.13030">FeatCal: Feature Calibration for Post-Merging Models</a>
+  </div>
+  <div class="pub-authors">
+    Yanggan Gu, Shuo Cai, Zihao Wang, Wenjun Wang, <strong>Yuanyi Wang</strong>, Pengkai Wang, Sirui Huang, Su Lu, Jianmin Wu, Hongxia Yang
+  </div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2605.13030">Paper</a>
+    <a href="https://github.com/egangu/featcal">Code</a>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-topline">
+    <span class="pub-venue">NeurIPS 2026</span>
+    <span class="pub-badge">Evaluations and Datasets Track</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2611.08369">NPCBench: A Clinical Apprenticeship Benchmark for Multimodal Care-Pathway Reasoning in Nasopharyngeal Carcinoma</a>
+  </div>
+  <div class="pub-authors">
+    Pengkai Wang, Wei-Wei Zhang, Yan Li, Min Tang, Zhitian Hou, Zeyu Liu, Guanghao Zhu, <strong>Yuanyi Wang</strong>, Yanggan Gu, Wenjun Wang, Minheng Ni, Congkai Xie, Zhijie Sang, Jianmin Wu, Ying Sun, Hongxia Yang 
+  </div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2611.08369">Paper</a>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-topline">
+    <span class="pub-venue">Findings of EMNLP 2026</span>
+  </div>
+  <div class="pub-title-row">
+    <a class="pub-title" href="https://arxiv.org/abs/2609.19553">From Parameters to Behaviors: A Survey of Model Fusion for Large Language Models</a>
+  </div>
+  <div class="pub-authors">
+    Shuo Cai, Yanggan Gu, Zihao Wang, <strong>Yuanyi Wang</strong>, Yibo Yan, Wenjun Wang, Yuhang Liu, Guanghao Zhu, Sirui Huang, Ming Li, Hongxia Yang
+  </div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2609.19553">Paper</a>
+    <a href="https://aclanthology.org/2026.findings-emnlp.722/">Proceedings</a>
   </div>
 </div>
 
@@ -296,58 +429,25 @@ I also lead the long-horizon post-training group within the coding agent team at
   </div>
 </div>
 
-<div class="pub-card featured">
+<div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue">NeurIPS 2026</span>
+    <span class="pub-venue preprint">Preprint · 2026</span>
+    <span class="pub-badge">Co-first author</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://huggingface.co/papers/2605.09608">Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2605.14546">Discovering Physical Directions in Weight Space: Composing Neural PDE Experts</a>
   </div>
   <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Yifan Yang, Su Lu, Yanggan Gu, Pengkai Wang, Wenjun Wang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Jialun Cao, Shing-Chi Cheung, Hongxia Yang
+    Pengkai Wang, Pengwei Liu, <strong>Yuanyi Wang</strong>, Guanyu Chen, Xingyu Ren, Xiaolong Li, Zhongkai Hao, Yuting Kong, Qixin Zhang, Dong Ni
   </div>
   <div class="pub-links">
-    <a href="https://huggingface.co/papers/2605.09608">Paper</a>
-    <a href="https://github.com/wyy-code/GCWM">Code</a>
+    <a href="https://arxiv.org/abs/2605.14546">Paper</a>
   </div>
 </div>
 
 <div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue">NeurIPS 2026</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://huggingface.co/papers/2605.13030">FeatCal: Feature Calibration for Post-Merging Models</a>
-  </div>
-  <div class="pub-authors">
-    Yanggan Gu, Shuo Cai, Zihao Wang, Wenjun Wang, <strong>Yuanyi Wang</strong>, Pengkai Wang, Sirui Huang, Su Lu, Jianmin Wu, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://huggingface.co/papers/2605.13030">Paper</a>
-    <a href="https://github.com/egangu/featcal">Code</a>
-  </div>
-</div>
-
-
-<div class="pub-card">
-  <div class="pub-topline">
-    <span class="pub-venue preprint">arXiv</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2602.13273">MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging</a>
-  </div>
-  <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Yanggan Gu, Zihao Wang, Kunxi Li, Yifan Yang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2602.13273">Paper</a>
-    <a href="https://github.com/wyy-code/mergepipe">Code</a>
-  </div>
-</div>
-
-<div class="pub-card">
-  <div class="pub-topline">
-    <span class="pub-venue preprint">arXiv</span>
+    <span class="pub-venue preprint">Preprint · 2026</span>
   </div>
   <div class="pub-title-row">
     <a class="pub-title" href="https://arxiv.org/abs/2605.16882">E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring</a>
@@ -363,96 +463,34 @@ I also lead the long-horizon post-training group within the coding agent team at
 
 <div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue preprint">arXiv</span>
-    <span class="pub-badge">Co-first author</span>
+    <span class="pub-venue preprint">Preprint · 2026</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/abs/2605.14546">Discovering Physical Directions in Weight Space: Composing Neural PDE Experts</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2602.13273">MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging</a>
   </div>
   <div class="pub-authors">
-    Pengkai Wang, Pengwei Liu, <strong>Yuanyi Wang</strong>, Guanyu Chen, Xingyu Ren, Xiaolong Li, Zhongkai Hao, Yuting Kong, Qixin Zhang, Dong Ni
+    <strong>Yuanyi Wang</strong>, Yanggan Gu, Zihao Wang, Kunxi Li, Yifan Yang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/abs/2605.14546">Paper</a>
-  </div>
-</div>
-
-<h2 id="pub-Fusion&Distillation" class="pub-year">Fusion&Distillation</h2>
-
-<div class="pub-card featured">
-  <div class="pub-topline">
-    <span class="pub-venue preprint">arXiv</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/abs/2605.26844">Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation</a>
-  </div>
-  <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Su Lu, Yanggan Gu, Pengkai Wang, Yifan Yang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://arxiv.org/abs/2605.26844">Paper</a>
-    <a href="https://github.com/wyy-code/TA-OPD">Code</a>
-  </div>
-</div>
-
-<div class="pub-card">
-  <div class="pub-topline">
-    <span class="pub-venue">EMNLP 2026</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://www.preprints.org/frontend/manuscript/412c5de33e20b4c7364a754d6fcab767/download_pub">From Parameters to Behaviors: A Survey of Model Fusion for Large Language Models</a>
-  </div>
-  <div class="pub-authors">
-    Shuo Cai, Yanggan Gu, Zihao Wang, <strong>Yuanyi Wang</strong>, Yibo Yan, Wenjun Wang, Yuhang Liu, Guanghao Zhu, Sirui Huang, Ming Li, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://www.preprints.org/frontend/manuscript/412c5de33e20b4c7364a754d6fcab767/download_pub">Paper</a>
-  </div>
-</div>
-
-<div class="pub-card">
-  <div class="pub-topline">
-    <span class="pub-venue">Nexus 2025</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://www.cell.com/nexus/pdf/S2950-1601(25)00049-X.pdf">Democratizing AI Through Model Fusion: A Comprehensive Review and Future Directions</a>
-  </div>
-  <div class="pub-authors">
-    Qi Zhou, Yiming Zhang, Yanggan Gu, <strong>Yuanyi Wang</strong>, Zhijie Sang, Zhaoyi Yan, Zhen Li, Shengyu Zhang, Fei Wu, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://www.cell.com/nexus/pdf/S2950-1601(25)00049-X.pdf">Paper</a>
-  </div>
-</div>
-
-<div class="pub-card featured">
-  <div class="pub-topline">
-    <span class="pub-venue">NeurIPS 2025</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2505.13893">InfiGFusion: Graph-on-Logits Distillation via Efficient Gromov-Wasserstein for Model Fusion</a>
-  </div>
-  <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Zhaoyi Yan, Yiming Zhang, Qi Zhou, Yanggan Gu, Fei Wu, Hongxia Yang
-  </div>
-  <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2505.13893">Paper</a>
-    <a href="https://huggingface.co/InfiX-ai/InfiGFusion-14B">Model</a>
+    <a href="https://arxiv.org/abs/2602.13273">Paper</a>
+    <a href="https://github.com/wyy-code/mergepipe">Code</a>
   </div>
 </div>
 
 <div class="pub-card">
   <div class="pub-topline">
     <span class="pub-venue">NeurIPS 2025</span>
+    <span class="pub-badge highlight">Spotlight</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2505.13878">InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2505.13878">InfiFPO: Implicit Model Fusion via Preference Optimization in Large Language Models</a>
   </div>
   <div class="pub-authors">
     Yanggan Gu, <strong>Yuanyi Wang</strong>, Zhaoyi Yan, Yiming Zhang, Qi Zhou, Fei Wu, Hongxia Yang
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2505.13878">Paper</a>
+    <a href="https://arxiv.org/abs/2505.13878">Paper</a>
+    <a href="https://github.com/InfiXAI/InfiFPO">Code</a>
     <a href="https://huggingface.co/InfiX-ai/InfiFPO-14B">Model</a>
   </div>
 </div>
@@ -472,54 +510,35 @@ I also lead the long-horizon post-training group within the coding agent team at
   </div>
 </div>
 
-
-<h2 id="pub-Alignment" class="pub-year">Alignment</h2>
-
-<div class="pub-card featured">
+<div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue">NAACL 2025</span>
+    <span class="pub-venue">ACM TKDD 2025</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2401.12798">Rethinking Smoothness for Fast and Adaptable Entity Alignment Decoding</a>
+    <a class="pub-title" href="https://doi.org/10.1145/3742436">Understanding and Guiding Weakly Supervised Entity Alignment with Potential Isomorphism Propagation</a>
   </div>
   <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Han Li, Haifeng Sun, Lei Zhang, Bo He, Wei Tang, Tianhao Yan, Qi Qi, Jingyu Wang
+    Haifeng Sun, <strong>Yuanyi Wang</strong>, Han Li, Wei Tang, Zirui Zhuang, Qi Qi, Jingyu Wang
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2401.12798">Paper</a>
-    <a href="https://github.com/wyy-code/TFP">Code</a>
+    <a href="https://doi.org/10.1145/3742436">Paper</a>
+    <a href="https://github.com/wyy-code/PipEA">Code</a>
   </div>
 </div>
 
 <div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue">TKDD</span>
+    <span class="pub-venue">NAACL 2025</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2402.03025">Understanding and Guiding Weakly Supervised Entity Alignment with Potential Isomorphism Propagation</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2401.12798">Rethinking Smoothness for Fast and Adaptable Entity Alignment Decoding</a>
   </div>
   <div class="pub-authors">
-    Haifeng Sun, <strong>Yuanyi Wang</strong>, Wei Tang, et al.
+    <strong>Yuanyi Wang</strong>, Han Li, Haifeng Sun, Lei Zhang, Bo He, Wei Tang, Tianhao Yan, Qi Qi, Jingyu Wang
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2402.03025">Paper</a>
-    <a href="https://github.com/wyy-code/PipEA">Code</a>
-  </div>
-</div>
-
-<div class="pub-card featured">
-  <div class="pub-topline">
-    <span class="pub-venue">ICDE 2024</span>
-  </div>
-  <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2401.17859">Towards Semantic Consistency: Dirichlet Energy Driven Robust Multi-Modal Entity Alignment</a>
-  </div>
-  <div class="pub-authors">
-    <strong>Yuanyi Wang</strong>, Haifeng Sun, Jiabo Wang, Jingyu Wang, Wei Tang, Qi Qi, Shaoling Sun, Jianxin Liao
-  </div>
-  <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2401.17859">Paper</a>
-    <a href="https://github.com/wyy-code/DESAlign">Code</a>
+    <a href="https://arxiv.org/abs/2401.12798">Paper</a>
+    <a href="https://github.com/wyy-code/TFP">Code</a>
   </div>
 </div>
 
@@ -528,18 +547,18 @@ I also lead the long-horizon post-training group within the coding agent team at
     <span class="pub-venue">ICDM 2024</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title" href="https://arxiv.org/pdf/2410.08877">Interdependency Matters: Graph Alignment for Multivariate Time Series Anomaly Detection</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2410.08877">Interdependency Matters: Graph Alignment for Multivariate Time Series Anomaly Detection</a>
   </div>
   <div class="pub-authors">
     <strong>Yuanyi Wang</strong>, Haifeng Sun, Chengsen Wang, Mengde Zhu, Jingyu Wang, Wei Tang, Qi Qi, Zirui Zhuang, Jianxin Liao
   </div>
   <div class="pub-links">
-    <a href="https://arxiv.org/pdf/2410.08877">Paper</a>
+    <a href="https://arxiv.org/abs/2410.08877">Paper</a>
     <a href="https://github.com/wyy-code/MADGA">Code</a>
   </div>
 </div>
 
-<div class="pub-card featured">
+<div class="pub-card">
   <div class="pub-topline">
     <span class="pub-venue">ICMR 2024</span>
     <span class="pub-badge highlight">Best Paper Candidate</span>
@@ -556,17 +575,19 @@ I also lead the long-horizon post-training group within the coding agent team at
   </div>
 </div>
 
-<h2 id="pub-Agents" class="pub-year">Agents</h2>
-
 <div class="pub-card">
   <div class="pub-topline">
-    <span class="pub-venue">NeurIPS 2026</span>
+    <span class="pub-venue">ICDE 2024</span>
   </div>
   <div class="pub-title-row">
-    <a class="pub-title">NPCBench: A Clinical Apprenticeship Benchmark for Guideline-Constrained Care-Pathway Reasoning in Nasopharyngeal Carcinoma</a>
+    <a class="pub-title" href="https://arxiv.org/abs/2401.17859">Towards Semantic Consistency: Dirichlet Energy Driven Robust Multi-Modal Entity Alignment</a>
   </div>
   <div class="pub-authors">
-    Pengkai Wang, Wei-Wei Zhang, Yan Li, Min Tang, Zhitian Hou, Zeyu Liu, Guanghao Zhu, <strong>Yuanyi Wang</strong>, Yanggan Gu, Wenjun Wang, Minheng Ni, Congkai Xie, Zhijie Sang, Jianmin Wu, Ying Sun, Hongxia Yang 
+    <strong>Yuanyi Wang</strong>, Haifeng Sun, Jiabo Wang, Jingyu Wang, Wei Tang, Qi Qi, Shaoling Sun, Jianxin Liao
+  </div>
+  <div class="pub-links">
+    <a href="https://arxiv.org/abs/2401.17859">Paper</a>
+    <a href="https://github.com/wyy-code/DESAlign">Code</a>
   </div>
 </div>
 
@@ -585,48 +606,26 @@ I also lead the long-horizon post-training group within the coding agent team at
   </div>
 </div>
 
+# 📖 Education
+
+- **Sep. 2025 – Present** — Ph.D. student in Computer Science, The Hong Kong Polytechnic University, Hong Kong
+- **Sep. 2022 – Jun. 2025** — Graduate study, Beijing University of Posts and Telecommunications (BUPT), Beijing; State Key Laboratory of Networking and Switching Technology
+- **Sep. 2018 – Jun. 2022** — B.S., Beijing University of Posts and Telecommunications (BUPT), Beijing
 
 # 🔬 Academic Service
 
-- **Conference reviewer:** ICLR, NeurIPS, ICML, WWW, ACL
-- **Journal reviewer:** SoftwareX, IEEE TNNLS
+- **Conference reviewer:** ICLR, NeurIPS, ICML, The Web Conference (WWW), ACL
+- **Journal reviewer:** SoftwareX, IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
 
-# 🎖 Honors and Awards
+# 🎖 Selected Honors and Awards
 
-- **Jun. 2025** — Outstanding Thesis Award, Top 1%
-- **Jun. 2025** — Outstanding Postgraduate of Beijing, Top 1%
-- **Nov. 2024** — National Scholarship, Top 1%
-- **Oct. 2024** — Outstanding Postgraduate, Top 5%
-- **Sep. 2022** — Outstanding Graduate of Beijing, Top 5%
+- **2024** — Best Paper Candidate, ACM ICMR
+- **Jun. 2025** — Outstanding Thesis Award
+- **Jun. 2025** — Outstanding Postgraduate of Beijing
+- **Nov. 2024** — National Scholarship
+- **Sep. 2022** — Outstanding Graduate of Beijing
 - **Dec. 2021** — Star of Youth Studies, awarded to 10 BUPT students each year
-- **Sep. 2019 – Sep. 2021** — National Encouragement Scholarship, three times, Top 3%
-
-# 📖 Education
-
-- **Sep. 2025 – Present** — Ph.D., The Hong Kong Polytechnic University, Hong Kong
-- **Sep. 2022 – Jun. 2025** — Postgraduate, State Key Laboratory of Networking and Switching Technology, BUPT, Beijing
-- **Sep. 2018 – Jun. 2022** — B.S., Beijing University of Posts and Telecommunications, Beijing
-- **Sep. 2015 – Jun. 2018** — Xi'an Tie Yi High School, Shaanxi
-
-
-# 💻 Internships
-
-- **Mar. 2025 – Present** — [InfiX-AI](https://infix-ai.com/), Guangdong, China — Researcher; Long-Horizon Post-Training Lead, Coding Agent Team ([InfiX-V1](https://arxiv.org/abs/2611.41324))
-- **Nov. 2023 – Jan. 2025** — Huawei 2012 Lab, Guangdong, China
-
-<!--
-# 📟 Media & Reports
-
-- [《他们，是闪闪发光的北邮人！》](https://mp.weixin.qq.com/s/-HP2uHssKdjbumYHcZyEMA)  
-  Official WeChat account of BUPT, with 11,000+ visits.
-- [《卓越风采录||学子说·王源毅：科研实践齐头并进》](https://mp.weixin.qq.com/s/jP7twFA9oUHcyJekh_SbHg)  
-  Official WeChat account of the Graduate College for Engineers, BUPT, with 1,000+ visits.
-- [《2020-2021学年北京邮电大学 “青学之星”评选候选人介绍第一弹》](https://mp.weixin.qq.com/s/XUarXNwU8Hq31W65nEm_ew)  
-  Official WeChat account of the Student Affairs Office, BUPT, with 2,000+ visits.
-- [《榜样在身边·“校十佳青学之星”获得者——王源毅》](https://mp.weixin.qq.com/s/JG6i1HwPSD--Xgmn9vrOgQ)  
-  Official WeChat account of the College of Science, BUPT.
--->
 
 # 🏃 Outside Research
 
-I was a member of BUPT's varsity team and ranked 5th in the Beijing amateur division for hammer throw. I also enjoy basketball, table tennis, badminton, and strength training.
+I was a member of BUPT's track and field team and placed fifth in the Beijing amateur division in the hammer throw. I also enjoy basketball, table tennis, badminton, and strength training.
