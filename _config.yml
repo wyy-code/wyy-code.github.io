@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yuanyi Wang"
-description              : "PolyU PhD | Model Fusion • LLM Distillation • Entity/Graph Alignment"
+description              : "PolyU PhD | LLM post-training • Long-horizon agents"
 repository               : "wyy-code/wyy-code.github.io"
 google_scholar_stats_use_cdn : false
 
