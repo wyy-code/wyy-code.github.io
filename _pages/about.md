@@ -81,7 +81,7 @@ redirect_from:
 <section id="about-me" aria-labelledby="yw-about">
   <h2 id="yw-about">About me</h2>
   <p>I am a PhD student in Computer Science at <a href="https://www.polyu.edu.hk/comp/">The Hong Kong Polytechnic University</a>, advised by <a href="https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-hongxia/">Prof. Hongxia Yang</a>.</p>
-  <p>At <a href="https://infix.io/">InfiX-AI</a>, I lead a <strong>six-person group</strong> within the coding agent team. We post-trained <a href="#infix-v1"><strong>InfiX-V1</strong></a> for <strong>long-horizon software engineering tasks</strong>. This mixture-of-experts model has <strong>209B parameters</strong> and activates 14B per token.</p>
+  <p>At <a href="https://infix.io/">InfiX-AI</a>, I lead the <strong>long-horizon post-training group</strong> within the coding agent team. We post-trained <a href="#infix-v1"><strong>InfiX-V1</strong></a> for <strong>long-horizon software engineering tasks</strong>. This mixture-of-experts model has <strong>209B parameters</strong> and activates 14B per token.</p>
   <p>My research focuses on <strong>LLM post-training and evaluation</strong>. I study how coding agents can make coordinated changes across a codebase without breaking existing functionality. I also investigate how training on longer tasks affects performance on shorter ones and which teacher predictions help a student learn during <a href="#ta-opd">on-policy distillation</a>.</p>
   <div class="yw-links yw-reading">
     <a href="#research">Research questions</a>
