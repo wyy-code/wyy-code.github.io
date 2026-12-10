@@ -186,7 +186,7 @@ redirect_from:
   <div class="yw-position">
     <h3><a href="https://infix.io/">InfiX-AI</a> <span>Researcher, Coding Agent Team</span></h3>
     <div class="yw-time">Mar 2025 – Present · Guangdong, China</div>
-    <p>I oversee trajectory generation, data curation, and evaluation on repository-level software engineering tasks. In experiments with supervised fine-tuning, reinforcement learning, and on-policy distillation, I vary the mix of short and long trajectories to see when gains on longer tasks come at the expense of shorter ones.</p>
+    <p>I oversee trajectory generation, data curation, and evaluation on repository-level software engineering tasks. The experiments and designs with supervised fine-tuning, reinforcement learning, and on-policy distillation are all included.</p>
   </div>
   <div class="yw-position">
     <h3>Huawei 2012 Lab <span>Machine Learning Research Intern</span></h3>
