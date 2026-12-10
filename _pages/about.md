@@ -186,7 +186,7 @@ redirect_from:
   <div class="yw-position">
     <h3><a href="https://infix.io/">InfiX-AI</a> <span>Researcher, Coding Agent Team</span></h3>
     <div class="yw-time">Mar 2025 – Present · Guangdong, China</div>
-    <p>I oversee trajectory generation, data curation, and evaluation on repository-level software engineering tasks. The experiments and designs with supervised fine-tuning, reinforcement learning, and on-policy distillation are all included.</p>
+    <p>I oversee trajectory generation, data curation, and evaluation on repository-level software engineering tasks. The experiments and designs with supervised fine-tuning, reinforcement learning, and on-policy distillation are all included. The checkpoint for our code-agent domain expert gets 76.2 on DeepSWE, while it gets 69.02 after MOPD, our final InfiX-V1.</p>
   </div>
   <div class="yw-position">
     <h3>Huawei 2012 Lab <span>Machine Learning Research Intern</span></h3>
