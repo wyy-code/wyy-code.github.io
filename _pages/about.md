@@ -82,7 +82,7 @@ redirect_from:
   <h2 id="yw-about">About me</h2>
   <p>I am a PhD student in Computer Science at <a href="https://www.polyu.edu.hk/comp/">The Hong Kong Polytechnic University</a>, advised by <a href="https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-hongxia/">Prof. Hongxia Yang</a>.</p>
   <p>At <a href="https://infix.io/">InfiX-AI</a>, I lead the <strong>long-horizon post-training group</strong> within the coding agent team. We post-trained <a href="#infix-v1"><strong>InfiX-V1</strong></a> for <strong>long-horizon software engineering tasks</strong>. This mixture-of-experts model has <strong>209B parameters</strong> and activates 14B per token.</p>
-  <p>My research focuses on <strong>LLM post-training and evaluation</strong>. I study how coding agents can make coordinated changes across a codebase without breaking existing functionality. I also investigate how training on longer tasks affects performance on shorter ones and which teacher predictions help a student learn during <a href="#ta-opd">on-policy distillation</a>.</p>
+  <p>My research focuses on <strong>LLM post-training</strong>. I study how coding agents can make coordinated changes across a codebase without breaking existing functionality. I also investigate how training on longer tasks affects performance on shorter ones and which teacher predictions help a student learn during <a href="#ta-opd">on-policy distillation</a>.</p>
   <div class="yw-links yw-reading">
     <a href="#research">Research questions</a>
     <a href="#publications">Selected work</a>
@@ -122,7 +122,7 @@ redirect_from:
     <div class="yw-venue">Technical Report · 2026</div>
     <h3><a href="https://arxiv.org/abs/2611.41324">InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence</a></h3>
     <div class="yw-authors">InfiX AI, Botao Yang, Cheng Li, Chenghao Zhang, …, <strong>Yuanyi Wang</strong>, …, Jianmin Wu, Hongxia Yang</div>
-    <p class="yw-result">I led the work on training data and evaluation for long-horizon coding tasks. We generated and curated agent trajectories and used them for supervised fine-tuning. <a href="https://infix.io/research/InfiX-V1">InfiX-V1-preview resolved <strong>69.03%</strong> of DeepSWE-v1.1 tasks</a>.</p>
+    <p class="yw-result">I led the work on training data and training recipes for long-horizon coding tasks. We generated and curated agent trajectories and used them for supervised fine-tuning. <a href="https://infix.io/research/InfiX-V1">InfiX-V1-preview resolved <strong>69.03%</strong> of DeepSWE-v1.1 tasks</a>.</p>
     <div class="yw-links">
       <a href="https://arxiv.org/abs/2611.41324">Technical report</a>
       <a href="https://huggingface.co/InfiX-ai/InfiX-V1-base">Base model</a>
@@ -186,7 +186,7 @@ redirect_from:
   <div class="yw-position">
     <h3><a href="https://infix.io/">InfiX-AI</a> <span>Researcher, Coding Agent Team</span></h3>
     <div class="yw-time">Mar 2025 – Present · Guangdong, China</div>
-    <p>I oversee trajectory generation, data curation, and evaluation on repository-level software engineering tasks. The experiments and designs with supervised fine-tuning, reinforcement learning, and on-policy distillation are all included. The checkpoint for our code-agent domain expert gets 76.2 on DeepSWE, while it gets 69.02 after MOPD, our final InfiX-V1.</p>
+    <p>I oversee trajectory generation, data curation, training recpies, and evaluation on repository-level software engineering tasks. The experiments and designs with supervised fine-tuning, reinforcement learning, and on-policy distillation are all included. The checkpoint for our code-agent domain expert gets 76.2 on DeepSWE, while it gets 69.02 after MOPD, our final InfiX-V1.</p>
   </div>
   <div class="yw-position">
     <h3>Huawei 2012 Lab <span>Machine Learning Research Intern</span></h3>
