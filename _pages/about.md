@@ -96,6 +96,7 @@ redirect_from:
 <section id="news" aria-labelledby="yw-news">
   <h2 id="yw-news">News</h2>
   <div class="yw-timeline">
+    <div><time datetime="2026-12">Dec 2026</time><p>ICLR 2027 accepted <a href="#smat">SMAT</a> and <a href="#e-pmq">E-PMQ</a>.</p></div>
     <div><time datetime="2026-12">Dec 2026</time><p>We released <a href="https://infix.io/news/infix-v1-launch">InfiX-V1</a>, along with the <a href="https://arxiv.org/abs/2611.41324">technical report</a> and <a href="https://huggingface.co/InfiX-ai/InfiX-V1-base">base model weights</a>.</p></div>
     <div><time datetime="2026-09">Sep 2026</time><p>NeurIPS 2026 accepted <a href="#featcal">FeatCal</a> (Spotlight), <a href="#gcwm">Geometry Conflict</a>, and <a href="#npcbench">NPCBench</a>.</p></div>
     <div><time datetime="2026-05">May 2026</time><p>Our work on <a href="#scaling">scaling laws for model merging</a> was accepted at ICML 2026.</p></div>
@@ -198,7 +199,28 @@ redirect_from:
 
 <section id="other-publications" aria-labelledby="yw-more">
   <h2 id="yw-more">More publications</h2>
-  <div class="yw-links yw-sections"><a href="#pub-2026">2026</a><a href="#pub-2025">2025</a><a href="#pub-2024">2024</a><a href="#preprints">Workshop &amp; preprints</a></div>
+  <div class="yw-links yw-sections"><a href="#pub-2027">2027</a><a href="#pub-2026">2026</a><a href="#pub-2025">2025</a><a href="#pub-2024">2024</a><a href="#preprints">Workshop &amp; preprints</a></div>
+  <h3 class="yw-year" id="pub-2027">2027</h3>
+  <article class="yw-paper" id="smat">
+    <div class="yw-venue">ICLR 2027 <span>Co-first author</span></div>
+    <h4><a href="https://arxiv.org/abs/2609.33437">SMAT: Simple and Efficient Merge-Aware Training</a></h4>
+    <div class="yw-authors">Yanggan Gu, <strong>Yuanyi Wang</strong>, Zhen Li, Shuo Cai, Yuhang Liu, Junzhuo Li, Zihao Wang, Hongxia Yang</div>
+    <div class="yw-links">
+      <a href="https://arxiv.org/abs/2609.33437">Paper</a>
+      <a href="https://github.com/egangu/smat">Code</a>
+    </div>
+  </article>
+
+  <article class="yw-paper" id="e-pmq">
+    <div class="yw-venue">ICLR 2027</div>
+    <h4><a href="https://arxiv.org/abs/2605.16882">E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring</a></h4>
+    <div class="yw-authors">Wenjun Wang, Yanggan Gu, Shuo Cai, <strong>Yuanyi Wang</strong>, Pengkai Wang, Jianmin Wu, Hongxia Yang</div>
+    <div class="yw-links">
+      <a href="https://arxiv.org/abs/2605.16882">Paper</a>
+      <a href="https://github.com/wwjzhy/E-PMQ">Code</a>
+    </div>
+  </article>
+
   <h3 class="yw-year" id="pub-2026">2026</h3>
   <article class="yw-paper" id="featcal">
     <div class="yw-venue">NeurIPS 2026 <span>Spotlight</span></div>
@@ -340,16 +362,6 @@ redirect_from:
     <div class="yw-authors">Pengkai Wang, Pengwei Liu, <strong>Yuanyi Wang</strong>, Guanyu Chen, Xingyu Ren, Xiaolong Li, Zhongkai Hao, Yuting Kong, Qixin Zhang, Dong Ni</div>
     <div class="yw-links">
       <a href="https://arxiv.org/abs/2605.14546">Paper</a>
-    </div>
-  </article>
-
-  <article class="yw-paper" id="e-pmq">
-    <div class="yw-venue">Preprint · 2026</div>
-    <h3><a href="https://arxiv.org/abs/2605.16882">E-PMQ: Expert-Guided Post-Merge Quantization with Merged-Weight Anchoring</a></h3>
-    <div class="yw-authors">Wenjun Wang, Yanggan Gu, Shuo Cai, <strong>Yuanyi Wang</strong>, Pengkai Wang, Jianmin Wu, Hongxia Yang</div>
-    <div class="yw-links">
-      <a href="https://arxiv.org/abs/2605.16882">Paper</a>
-      <a href="https://github.com/wwjzhy/E-PMQ">Code</a>
     </div>
   </article>
 </section>
