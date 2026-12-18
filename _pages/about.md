@@ -394,6 +394,15 @@ redirect_from:
     </div>
   </article>
 
+  <article class="yw-paper" id="sustainable-fusion">
+    <div class="yw-venue">Journal of Modern Power Systems and Clean Energy 2026</div>
+    <h4 id="sustainable-fusion-title"><a href="https://doi.org/10.35833/MPCE.2025.000973">Model Fusion for Scalable and Sustainable Artificial Intelligence: A Review and Outlook</a></h4>
+    <div class="yw-authors">Qi Zhou, Yiming Zhang, Yanggan Gu, <strong>Yuanyi Wang</strong>, Zhaoyi Yan, Zhen Li, Chi Yung Chung, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="sustainable-fusion-title">
+      <a href="https://doi.org/10.35833/MPCE.2025.000973"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
+    </div>
+  </article>
+
   <h3 class="yw-year" id="pub-2025">2025</h3>
   <article class="yw-paper" id="infifpo">
     <div class="yw-venue">NeurIPS 2025 <span class="yw-award"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-star"></use></svg>Spotlight</span></div>
@@ -490,6 +499,16 @@ redirect_from:
     </div>
   </article>
 
+  <article class="yw-paper" id="mergepipe-data">
+    <div class="yw-venue yw-preprint">Preprint · 2026 <span class="yw-equal">Co-first author</span></div>
+    <h3 id="mergepipe-data-title"><a href="https://arxiv.org/abs/2612.04074">MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging</a></h3>
+    <div class="yw-authors"><strong>Yuanyi Wang</strong>, Guanghao Zhu, Yanggan Gu, Su Lu, Yifan Yang, Xijun Xiang, Xuhuan Li, Kunxi Li, Zihao Wang, Zhaoyi Yan, Congkai Xie, Jianmin Wu, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="mergepipe-data-title">
+      <a href="https://arxiv.org/abs/2612.04074"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
+      <a href="https://github.com/wyy-code/mergepipe"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-code"></use></svg>Code</a>
+    </div>
+  </article>
+
   <article class="yw-paper" id="mergepipe">
     <div class="yw-venue yw-preprint">Preprint · 2026</div>
     <h3 id="mergepipe-title"><a href="https://arxiv.org/abs/2602.13273">MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging</a></h3>
@@ -497,6 +516,44 @@ redirect_from:
     <div class="yw-links" role="group" aria-labelledby="mergepipe-title">
       <a href="https://arxiv.org/abs/2602.13273"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
       <a href="https://github.com/wyy-code/mergepipe"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-code"></use></svg>Code</a>
+    </div>
+  </article>
+
+  <article class="yw-paper" id="fusioneval">
+    <div class="yw-venue yw-preprint">Preprint · 2026</div>
+    <h3 id="fusioneval-title"><a href="https://arxiv.org/abs/2610.30162">FusionEval: Benchmarking Model Fusion for Large Language Models</a></h3>
+    <div class="yw-authors">Shuo Cai, Yanggan Gu, Yuhang Liu, Su Lu, <strong>Yuanyi Wang</strong>, Yang Yu, Zhen Li, Zhitian Hou, Guanghao Zhu, Ming Li, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="fusioneval-title">
+      <a href="https://arxiv.org/abs/2610.30162"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
+      <a href="https://github.com/Baicaihaochi/FusionEval_Benchmark"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-code"></use></svg>Code</a>
+    </div>
+  </article>
+
+  <article class="yw-paper" id="infimed2">
+    <div class="yw-venue yw-preprint">Preprint · 2026</div>
+    <h3 id="infimed2-title"><a href="https://arxiv.org/abs/2609.34798">InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision</a></h3>
+    <div class="yw-authors">Guanghao Zhu, Zeyu Liu, Zhitian Hou, Pengkai Wang, Zhijie Sang, Shuo Cai, Yang Yu, <strong>Yuanyi Wang</strong>, Yanggan Gu, Congkai Xie, Jianmin Wu, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="infimed2-title">
+      <a href="https://arxiv.org/abs/2609.34798"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
+    </div>
+  </article>
+
+  <article class="yw-paper" id="routing-drift">
+    <div class="yw-venue yw-preprint">Preprint · 2026 <span class="yw-equal">Co-first author</span></div>
+    <h3 id="routing-drift-title"><a href="https://arxiv.org/abs/2609.32821">Routing Drift Alone Does Not Diagnose Failure in Merged MoE LLMs</a></h3>
+    <div class="yw-authors"><strong>Yuanyi Wang</strong>, Yanggan Gu, Su Lu, Guanghao Zhu, Pengkai Wang, Yifan Yang, Congkai Xie, Zhaoyi Yan, Jianmin Wu, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="routing-drift-title">
+      <a href="https://arxiv.org/abs/2609.32821"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
+      <a href="https://github.com/wyy-code/SRR"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-code"></use></svg>Code</a>
+    </div>
+  </article>
+
+  <article class="yw-paper" id="coevalchain">
+    <div class="yw-venue yw-preprint">Preprint · 2026</div>
+    <h3 id="coevalchain-title"><a href="https://arxiv.org/abs/2602.08229">Toward Reliable LLM Evaluation: Process-Aware Measurement and Auditable Collaboration</a></h3>
+    <div class="yw-authors">Yifan Yang, Xijun Xiang, <strong>Yuanyi Wang</strong>, Jinjia Li, Puhao Zheng, Ningcong Gao, Zhijie Sang, Jianmin Wu, Ming Li, Hongxia Yang</div>
+    <div class="yw-links" role="group" aria-labelledby="coevalchain-title">
+      <a href="https://arxiv.org/abs/2602.08229"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Paper</a>
     </div>
   </article>
 
