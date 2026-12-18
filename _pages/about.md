@@ -256,7 +256,7 @@ redirect_from:
     <div class="yw-venue">Technical report · 2026</div>
     <h3 id="infix-v1-title"><a href="https://arxiv.org/abs/2611.41324">InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence</a></h3>
     <div class="yw-authors">InfiX AI, Botao Yang, Cheng Li, Chenghao Zhang, …, <strong>Yuanyi Wang</strong>, …, Jianmin Wu, Hongxia Yang</div>
-    <p class="yw-result">I led the design of the post-training recipe for long-horizon coding tasks. My group generated and curated agent trajectories for supervised fine-tuning. <a href="https://infix.io/research/InfiX-V1">InfiX-V1-preview</a> scored <strong>69.03 on DeepSWE-v1.1</strong>.</p>
+    <p class="yw-result">I led the design of the post-training recipe for long-horizon coding tasks. My group also generated and curated agent trajectories for supervised fine-tuning and reinforcement learning. <a href="https://infix.io/research/InfiX-V1">InfiX-V1-preview</a> scored <strong>69.03 on DeepSWE-v1.1</strong>.</p>
     <div class="yw-links" role="group" aria-labelledby="infix-v1-title">
       <a href="https://arxiv.org/abs/2611.41324"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-paper"></use></svg>Report</a>
       <a href="https://huggingface.co/InfiX-ai/InfiX-V1-base"><svg class="yw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#yw-i-model"></use></svg>Base model</a>
